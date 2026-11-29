@@ -1,0 +1,11 @@
+{
+  "args": {},
+  "headers": {
+    "Accept": "*/*",
+    "Host": "httpbin.org",
+    "User-Agent": "curl/8.5.0"
+  },
+  "method": "GET",
+  "origin": "220.202.118.148",
+  "url": "https://httpbin.org/get"
+}
